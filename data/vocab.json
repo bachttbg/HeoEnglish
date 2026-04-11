@@ -1,0 +1,3032 @@
+[
+  {
+    "id": 1,
+    "word": "creating long-term solutions",
+    "phonetic": "/kriˈeɪtɪŋ ˈlɔːŋ tɜːrm səˈluːʃnz/",
+    "meaning": "tạo giải pháp lâu dài",
+    "example": "Designers focus on creating long-term solutions for global issues.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 2,
+    "word": "improving quality of life",
+    "phonetic": "/ɪmˈpruːvɪŋ ˈkwɑːləti əv laɪf/",
+    "meaning": "cải thiện chất lượng cuộc sống",
+    "example": "Good design helps improving quality of life for everyone.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 3,
+    "word": "thinking ahead",
+    "phonetic": "/ˈθɪŋkɪŋ əˈhed/",
+    "meaning": "suy nghĩ trước",
+    "example": "Thinking ahead avoids problems in the future.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 4,
+    "word": "practical solutions",
+    "phonetic": "/ˈpræktɪkəl səˈluːʃnz/",
+    "meaning": "giải pháp thực tế",
+    "example": "We need practical solutions, not just beautiful ideas.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 5,
+    "word": "simple solutions",
+    "phonetic": "/ˈsɪmpəl səˈluːʃnz/",
+    "meaning": "giải pháp đơn giản",
+    "example": "Simple solutions are often the most effective.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 6,
+    "word": "useful design",
+    "phonetic": "/ˈjuːsfəl dɪˈzaɪn/",
+    "meaning": "thiết kế hữu ích",
+    "example": "A useful design solves everyday problems.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 7,
+    "word": "functional design",
+    "phonetic": "/ˈfʌŋkʃənl dɪˈzaɪn/",
+    "meaning": "thiết kế theo chức năng",
+    "example": "Functional design prioritizes how something works over how it looks.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 8,
+    "word": "easy to use",
+    "phonetic": "/ˈiːzi tə juːz/",
+    "meaning": "dễ sử dụng",
+    "example": "This app is easy to use for all ages.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 9,
+    "word": "user-friendly",
+    "phonetic": "/ˌjuːzər ˈfrendli/",
+    "meaning": "thân thiện với người dùng",
+    "example": "A user-friendly interface helps customers navigate easily.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 10,
+    "word": "simple and intuitive",
+    "phonetic": "/ˈsɪmpəl ænd ɪnˈtjuːɪtɪv/",
+    "meaning": "đơn giản và dễ hiểu",
+    "example": "The menu is simple and intuitive for beginners.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 11,
+    "word": "meet user needs",
+    "phonetic": "/miːt ˈjuːzər niːdz/",
+    "meaning": "đáp ứng nhu cầu người dùng",
+    "example": "Good products must meet user needs effectively.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 12,
+    "word": "user needs",
+    "phonetic": "/ˈjuːzər niːdz/",
+    "meaning": "nhu cầu người dùng",
+    "example": "Understanding user needs is the first step in design.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 13,
+    "word": "real-life use",
+    "phonetic": "/ˈriːl laɪf juːs/",
+    "meaning": "sử dụng thực tế",
+    "example": "The product was tested in real-life use.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 14,
+    "word": "everyday use",
+    "phonetic": "/ˈevrideɪ juːs/",
+    "meaning": "sử dụng hằng ngày",
+    "example": "This tool is durable for everyday use.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 15,
+    "word": "make life easier",
+    "phonetic": "/meɪk laɪf ˈiːziər/",
+    "meaning": "làm cuộc sống dễ hơn",
+    "example": "Smartphones make life easier in many ways.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 16,
+    "word": "save time and effort",
+    "phonetic": "/seɪv taɪm ænd ˈefərt/",
+    "meaning": "tiết kiệm thời gian và công sức",
+    "example": "Good organization saves time and effort.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 17,
+    "word": "convenience and comfort",
+    "phonetic": "/kənˈviːniəns ænd ˈkʌmfərt/",
+    "meaning": "sự tiện lợi và thoải mái",
+    "example": "Modern homes are designed for convenience and comfort.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 18,
+    "word": "good design",
+    "phonetic": "/ɡʊd dɪˈzaɪn/",
+    "meaning": "thiết kế tốt",
+    "example": "Good design is both beautiful and useful.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 19,
+    "word": "bad design",
+    "phonetic": "/bæd dɪˈzaɪn/",
+    "meaning": "thiết kế kém",
+    "example": "Bad design confuses users.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 20,
+    "word": "design for everyone",
+    "phonetic": "/dɪˈzaɪn fɔːr ˈevriwʌn/",
+    "meaning": "thiết kế cho mọi người",
+    "example": "We should design for everyone, including people with disabilities.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 21,
+    "word": "inclusive design",
+    "phonetic": "/ɪnˈkluːsɪv dɪˈzaɪn/",
+    "meaning": "thiết kế toàn diện",
+    "example": "Inclusive design ensures no one is left out.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 22,
+    "word": "accessibility",
+    "phonetic": "/əkˌsesəˈbɪləti/",
+    "meaning": "khả năng tiếp cận",
+    "example": "Accessibility is important for public buildings.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 23,
+    "word": "easy access",
+    "phonetic": "/ˈiːzi ˈækses/",
+    "meaning": "dễ tiếp cận",
+    "example": "The ramp provides easy access for wheelchairs.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 24,
+    "word": "equal access",
+    "phonetic": "/ˈiːkwəl ˈækses/",
+    "meaning": "cơ hội tiếp cận bình đẳng",
+    "example": "Everyone deserves equal access to education.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 25,
+    "word": "affordable design",
+    "phonetic": "/əˈfɔːrdəbl dɪˈzaɪn/",
+    "meaning": "thiết kế giá rẻ",
+    "example": "Affordable design helps low-income families.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 26,
+    "word": "low-cost solutions",
+    "phonetic": "/loʊ kɔːst səˈluːʃnz/",
+    "meaning": "giải pháp chi phí thấp",
+    "example": "Low-cost solutions can solve many problems.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 27,
+    "word": "cost-effective solutions",
+    "phonetic": "/kɔːst ɪˈfektɪv səˈluːʃnz/",
+    "meaning": "giải pháp tiết kiệm chi phí",
+    "example": "We need cost-effective solutions for clean water.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 28,
+    "word": "save money",
+    "phonetic": "/seɪv ˈmʌni/",
+    "meaning": "tiết kiệm tiền",
+    "example": "Using LED bulbs saves money on electricity.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 29,
+    "word": "high quality design",
+    "phonetic": "/haɪ ˈkwɑːləti dɪˈzaɪn/",
+    "meaning": "thiết kế chất lượng cao",
+    "example": "High quality design lasts longer.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 30,
+    "word": "strong and durable",
+    "phonetic": "/strɔːŋ ænd ˈdʊrəbl/",
+    "meaning": "bền và chắc",
+    "example": "This table is strong and durable.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 31,
+    "word": "long-lasting products",
+    "phonetic": "/lɔːŋ ˈlæstɪŋ ˈprɑːdʌkts/",
+    "meaning": "sản phẩm lâu bền",
+    "example": "Consumers prefer long-lasting products.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 32,
+    "word": "long-lasting solutions",
+    "phonetic": "/lɔːŋ ˈlæstɪŋ səˈluːʃnz/",
+    "meaning": "giải pháp lâu dài",
+    "example": "We invest in long-lasting solutions for infrastructure.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 33,
+    "word": "reduce costs",
+    "phonetic": "/rɪˈduːs kɔːsts/",
+    "meaning": "giảm chi phí",
+    "example": "Efficient production helps reduce costs.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 34,
+    "word": "focus on essentials",
+    "phonetic": "/ˈfoʊkəs ɑːn ɪˈsenʃəlz/",
+    "meaning": "tập trung vào điều quan trọng",
+    "example": "Minimalist design focuses on essentials.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 35,
+    "word": "simple production",
+    "phonetic": "/ˈsɪmpəl prəˈdʌkʃn/",
+    "meaning": "sản xuất đơn giản",
+    "example": "Simple production lowers manufacturing errors.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 36,
+    "word": "efficient materials",
+    "phonetic": "/ɪˈfɪʃənt məˈtɪriəlz/",
+    "meaning": "vật liệu hiệu quả",
+    "example": "Efficient materials reduce waste.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 37,
+    "word": "use fewer materials",
+    "phonetic": "/juːz ˈfjuːər məˈtɪriəlz/",
+    "meaning": "dùng ít vật liệu hơn",
+    "example": "Using fewer materials saves resources.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 38,
+    "word": "reduce waste",
+    "phonetic": "/rɪˈduːs weɪst/",
+    "meaning": "giảm rác thải",
+    "example": "Recycling helps reduce waste.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 39,
+    "word": "waste reduction",
+    "phonetic": "/weɪst rɪˈdʌkʃn/",
+    "meaning": "giảm rác thải",
+    "example": "Waste reduction is a global goal.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 40,
+    "word": "reuse materials",
+    "phonetic": "/riːˈjuːz məˈtɪriəlz/",
+    "meaning": "tái sử dụng vật liệu",
+    "example": "We can reuse materials like glass and paper.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 41,
+    "word": "recyclable materials",
+    "phonetic": "/riːˈsaɪkləbl məˈtɪriəlz/",
+    "meaning": "vật liệu tái chế",
+    "example": "Use recyclable materials for packaging.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 42,
+    "word": "eco-friendly materials",
+    "phonetic": "/ˈiːkoʊ ˈfrendli məˈtɪriəlz/",
+    "meaning": "vật liệu thân thiện môi trường",
+    "example": "Eco-friendly materials are better for the planet.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 43,
+    "word": "environmentally friendly",
+    "phonetic": "/ɪnˌvaɪrənˈmentəli ˈfrendli/",
+    "meaning": "thân thiện môi trường",
+    "example": "This product is environmentally friendly.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 44,
+    "word": "protect the environment",
+    "phonetic": "/prəˈtekt ði ɪnˈvaɪrənmənt/",
+    "meaning": "bảo vệ môi trường",
+    "example": "We must protect the environment for future generations.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 45,
+    "word": "environmental protection",
+    "phonetic": "/ɪnˌvaɪrənˈmentl prəˈtekʃn/",
+    "meaning": "bảo vệ môi trường",
+    "example": "Environmental protection starts with small actions.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 46,
+    "word": "protect the planet",
+    "phonetic": "/prəˈtekt ðə ˈplænɪt/",
+    "meaning": "bảo vệ hành tinh",
+    "example": "Clean energy helps protect the planet.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 47,
+    "word": "sustainable design",
+    "phonetic": "/səˈsteɪnəbl dɪˈzaɪn/",
+    "meaning": "thiết kế bền vững",
+    "example": "Sustainable design considers the entire product life cycle.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 48,
+    "word": "sustainable future",
+    "phonetic": "/səˈsteɪnəbl ˈfjuːtʃər/",
+    "meaning": "tương lai bền vững",
+    "example": "We work toward a sustainable future.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 49,
+    "word": "green design",
+    "phonetic": "/ɡriːn dɪˈzaɪn/",
+    "meaning": "thiết kế xanh",
+    "example": "Green design uses renewable resources.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 50,
+    "word": "energy-efficient design",
+    "phonetic": "/ˈenərdʒi ɪˈfɪʃənt dɪˈzaɪn/",
+    "meaning": "thiết kế tiết kiệm năng lượng",
+    "example": "Energy-efficient design lowers electricity bills.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 51,
+    "word": "save energy",
+    "phonetic": "/seɪv ˈenərdʒi/",
+    "meaning": "tiết kiệm năng lượng",
+    "example": "Turn off lights to save energy.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 52,
+    "word": "reduce carbon footprint",
+    "phonetic": "/rɪˈduːs ˈkɑːrbən ˈfʊtprɪnt/",
+    "meaning": "giảm dấu chân carbon",
+    "example": "Walk or bike to reduce carbon footprint.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 53,
+    "word": "use clean energy",
+    "phonetic": "/juːz kliːn ˈenərdʒi/",
+    "meaning": "dùng năng lượng sạch",
+    "example": "Solar panels use clean energy.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 54,
+    "word": "natural resources",
+    "phonetic": "/ˈnætʃrəl ˈriːsɔːrsɪz/",
+    "meaning": "tài nguyên thiên nhiên",
+    "example": "We must protect natural resources.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 55,
+    "word": "save resources",
+    "phonetic": "/seɪv ˈriːsɔːrsɪz/",
+    "meaning": "tiết kiệm tài nguyên",
+    "example": "Saving resources helps the planet.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 56,
+    "word": "limited resources",
+    "phonetic": "/ˈlɪmɪtɪd ˈriːsɔːrsɪz/",
+    "meaning": "tài nguyên hạn chế",
+    "example": "Water is one of our limited resources.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 57,
+    "word": "global issues",
+    "phonetic": "/ˈɡloʊbl ˈɪʃuːz/",
+    "meaning": "vấn đề toàn cầu",
+    "example": "Climate change is one of many global issues.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 58,
+    "word": "climate change",
+    "phonetic": "/ˈklaɪmət tʃeɪndʒ/",
+    "meaning": "biến đổi khí hậu",
+    "example": "Climate change affects everyone on Earth.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 59,
+    "word": "real-world problems",
+    "phonetic": "/ˈriːl wɜːrld ˈprɑːbləmz/",
+    "meaning": "vấn đề thực tế",
+    "example": "Designers solve real-world problems.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 60,
+    "word": "solve problems",
+    "phonetic": "/sɑːlv ˈprɑːbləmz/",
+    "meaning": "giải quyết vấn đề",
+    "example": "Engineers solve problems creatively.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 61,
+    "word": "problem-solving skills",
+    "phonetic": "/ˈprɑːbləm sɑːlvɪŋ skɪlz/",
+    "meaning": "kỹ năng giải quyết vấn đề",
+    "example": "Problem-solving skills are essential for designers.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 62,
+    "word": "creative thinking",
+    "phonetic": "/kriˈeɪtɪv ˈθɪŋkɪŋ/",
+    "meaning": "tư duy sáng tạo",
+    "example": "Creative thinking leads to innovation.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 63,
+    "word": "find better solutions",
+    "phonetic": "/faɪnd ˈbetər səˈluːʃnz/",
+    "meaning": "tìm giải pháp tốt hơn",
+    "example": "We always try to find better solutions.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 64,
+    "word": "better solutions",
+    "phonetic": "/ˈbetər səˈluːʃnz/",
+    "meaning": "giải pháp tốt hơn",
+    "example": "Better solutions save time and money.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 65,
+    "word": "design improvement",
+    "phonetic": "/dɪˈzaɪn ɪmˈpruːvmənt/",
+    "meaning": "cải tiến thiết kế",
+    "example": "Design improvement is an ongoing process.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 66,
+    "word": "modern design",
+    "phonetic": "/ˈmɑːdərn dɪˈzaɪn/",
+    "meaning": "thiết kế hiện đại",
+    "example": "Modern design emphasizes simplicity.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 67,
+    "word": "smart design",
+    "phonetic": "/smɑːrt dɪˈzaɪn/",
+    "meaning": "thiết kế thông minh",
+    "example": "Smart design anticipates user needs.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 68,
+    "word": "simple but effective solutions",
+    "phonetic": "/ˈsɪmpəl bʌt ɪˈfektɪv səˈluːʃnz/",
+    "meaning": "giải pháp đơn giản nhưng hiệu quả",
+    "example": "Simple but effective solutions are often the best.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 69,
+    "word": "smart solutions",
+    "phonetic": "/smɑːrt səˈluːʃnz/",
+    "meaning": "giải pháp thông minh",
+    "example": "Smart solutions use technology wisely.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 70,
+    "word": "use smart technology",
+    "phonetic": "/juːz smɑːrt tekˈnɑːlədʒi/",
+    "meaning": "sử dụng công nghệ thông minh",
+    "example": "Many homes use smart technology to save energy.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 71,
+    "word": "make things easier",
+    "phonetic": "/meɪk θɪŋz ˈiːziər/",
+    "meaning": "làm mọi thứ dễ hơn",
+    "example": "Good tools make things easier.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 72,
+    "word": "improve daily life",
+    "phonetic": "/ɪmˈpruːv ˈdeɪli laɪf/",
+    "meaning": "cải thiện cuộc sống hằng ngày",
+    "example": "Design can improve daily life in small ways.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 73,
+    "word": "daily life",
+    "phonetic": "/ˈdeɪli laɪf/",
+    "meaning": "cuộc sống hằng ngày",
+    "example": "Technology is part of daily life.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 74,
+    "word": "modern lifestyle",
+    "phonetic": "/ˈmɑːdərn ˈlaɪfstaɪl/",
+    "meaning": "lối sống hiện đại",
+    "example": "The modern lifestyle is fast-paced.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 75,
+    "word": "change the way we live",
+    "phonetic": "/tʃeɪndʒ ðə weɪ wiː lɪv/",
+    "meaning": "thay đổi cách chúng ta sống",
+    "example": "Inventions change the way we live.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 76,
+    "word": "user experience",
+    "phonetic": "/ˈjuːzər ɪkˈspɪriəns/",
+    "meaning": "trải nghiệm người dùng",
+    "example": "A good user experience keeps customers happy.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 77,
+    "word": "good experience",
+    "phonetic": "/ɡʊd ɪkˈspɪriəns/",
+    "meaning": "trải nghiệm tốt",
+    "example": "We want every customer to have a good experience.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 78,
+    "word": "easy experience",
+    "phonetic": "/ˈiːzi ɪkˈspɪriəns/",
+    "meaning": "trải nghiệm dễ dàng",
+    "example": "The website offers an easy experience.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 79,
+    "word": "simple design",
+    "phonetic": "/ˈsɪmpəl dɪˈzaɪn/",
+    "meaning": "thiết kế đơn giản",
+    "example": "Simple design is often the most elegant.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 80,
+    "word": "clean design",
+    "phonetic": "/kliːn dɪˈzaɪn/",
+    "meaning": "thiết kế gọn gàng",
+    "example": "Clean design avoids clutter.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 81,
+    "word": "beautiful design",
+    "phonetic": "/ˈbjuːtɪfəl dɪˈzaɪn/",
+    "meaning": "thiết kế đẹp",
+    "example": "Beautiful design attracts customers.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 82,
+    "word": "aesthetic appeal",
+    "phonetic": "/iːsˈθetɪk əˈpiːl/",
+    "meaning": "tính thẩm mỹ",
+    "example": "The product's aesthetic appeal draws attention.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 83,
+    "word": "look good",
+    "phonetic": "/lʊk ɡʊd/",
+    "meaning": "trông đẹp",
+    "example": "It's important that products look good and work well.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 84,
+    "word": "work well",
+    "phonetic": "/wɜːrk wel/",
+    "meaning": "hoạt động tốt",
+    "example": "This machine works well even after years of use.",
+    "topic": "Design",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 85,
+    "word": "balance form and function",
+    "phonetic": "/ˈbæləns fɔːrm ænd ˈfʌŋkʃn/",
+    "meaning": "cân bằng hình thức và chức năng",
+    "example": "Good design balances form and function.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 86,
+    "word": "focus on function",
+    "phonetic": "/ˈfoʊkəs ɑːn ˈfʌŋkʃn/",
+    "meaning": "tập trung vào chức năng",
+    "example": "Industrial design should focus on function first.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 87,
+    "word": "focus on users",
+    "phonetic": "/ˈfoʊkəs ɑːn ˈjuːzərz/",
+    "meaning": "tập trung vào người dùng",
+    "example": "We always focus on users when designing.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 88,
+    "word": "user-centered design",
+    "phonetic": "/ˈjuːzər ˈsentərd dɪˈzaɪn/",
+    "meaning": "thiết kế lấy người dùng làm trung tâm",
+    "example": "User-centered design involves testing with real people.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 89,
+    "word": "understand users",
+    "phonetic": "/ˌʌndərˈstænd ˈjuːzərz/",
+    "meaning": "hiểu người dùng",
+    "example": "To design well, you must understand users.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 90,
+    "word": "meet real needs",
+    "phonetic": "/miːt riːl niːdz/",
+    "meaning": "đáp ứng nhu cầu thực tế",
+    "example": "Products must meet real needs to succeed.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 91,
+    "word": "real-life application",
+    "phonetic": "/ˈriːl laɪf ˌæplɪˈkeɪʃn/",
+    "meaning": "ứng dụng thực tế",
+    "example": "The theory has real-life application in medicine.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 92,
+    "word": "practical use",
+    "phonetic": "/ˈpræktɪkəl juːs/",
+    "meaning": "sử dụng thực tế",
+    "example": "This tool has many practical uses.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 93,
+    "word": "urban planning",
+    "phonetic": "/ˈɜːrbən ˈplænɪŋ/",
+    "meaning": "quy hoạch đô thị",
+    "example": "Good urban planning reduces traffic.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 94,
+    "word": "public spaces",
+    "phonetic": "/ˈpʌblɪk speɪsɪz/",
+    "meaning": "không gian công cộng",
+    "example": "Parks are important public spaces.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 95,
+    "word": "green spaces",
+    "phonetic": "/ɡriːn speɪsɪz/",
+    "meaning": "không gian xanh",
+    "example": "Green spaces improve mental health.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 96,
+    "word": "livable cities",
+    "phonetic": "/ˈlɪvəbl ˈsɪtiz/",
+    "meaning": "thành phố đáng sống",
+    "example": "Good design makes livable cities.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 97,
+    "word": "public transportation",
+    "phonetic": "/ˈpʌblɪk ˌtrænspɔːrˈteɪʃn/",
+    "meaning": "giao thông công cộng",
+    "example": "Public transportation reduces pollution.",
+    "topic": "Design",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 98,
+    "word": "transportation systems",
+    "phonetic": "/ˌtrænspɔːrˈteɪʃn ˈsɪstəmz/",
+    "meaning": "hệ thống giao thông",
+    "example": "Modern transportation systems are efficient.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 99,
+    "word": "space optimization",
+    "phonetic": "/speɪs ˌɑːptɪməˈzeɪʃn/",
+    "meaning": "tối ưu hóa không gian",
+    "example": "Space optimization is key in small apartments.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 100,
+    "word": "eco-conscious lifestyle",
+    "phonetic": "/ˈiːkoʊ ˈkɑːnʃəs ˈlaɪfstaɪl/",
+    "meaning": "lối sống có ý thức môi trường",
+    "example": "An eco-conscious lifestyle reduces waste.",
+    "topic": "Design",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 101,
+    "word": "migrate to a new place",
+    "phonetic": "/maɪˈɡreɪt/",
+    "meaning": "di cư đến một nơi mới",
+    "example": "Many birds migrate to a new place in winter.",
+    "topic": "Migration",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 102,
+    "word": "settle and make a home",
+    "phonetic": "/ˈsetl/",
+    "meaning": "định cư và lập nhà",
+    "example": "They decided to settle and make a home in Canada.",
+    "topic": "Migration",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 103,
+    "word": "forced migration",
+    "phonetic": "/fɔːrst/",
+    "meaning": "di cư bắt buộc",
+    "example": "War caused the forced migration of thousands.",
+    "topic": "Migration",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 104,
+    "word": "voluntary migration",
+    "phonetic": "/ˈvɑːlənteri/",
+    "meaning": "di cư tự nguyện",
+    "example": "Voluntary migration often seeks better opportunities.",
+    "topic": "Migration",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 105,
+    "word": "emigrate from a country",
+    "phonetic": "/ˈemɪɡreɪt/",
+    "meaning": "rời khỏi một quốc gia",
+    "example": "Many people emigrate from their home country for work.",
+    "topic": "Migration",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 106,
+    "word": "immigrate into a country",
+    "phonetic": "/ˈɪmɪɡreɪt/",
+    "meaning": "nhập cư vào một quốc gia",
+    "example": "She decided to immigrate into Canada.",
+    "topic": "Migration",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 107,
+    "word": "international migration",
+    "phonetic": "/ˌɪntərˈnæʃnəl/",
+    "meaning": "di cư quốc tế",
+    "example": "International migration has increased globally.",
+    "topic": "Migration",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 108,
+    "word": "domestic migration",
+    "phonetic": "/dəˈmestɪk/",
+    "meaning": "di cư trong nước",
+    "example": "Domestic migration often moves from rural to urban areas.",
+    "topic": "Migration",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 109,
+    "word": "move from one region to another",
+    "phonetic": "/muːv frʌm wʌn ˈriːdʒən/",
+    "meaning": "di chuyển từ vùng này sang vùng khác",
+    "example": "Families move from one region to another for better jobs.",
+    "topic": "Migration",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 110,
+    "word": "move to large cities",
+    "phonetic": "/muːv tə lɑːrdʒ ˈsɪtiz/",
+    "meaning": "di chuyển đến các thành phố lớn",
+    "example": "Young people often move to large cities for education.",
+    "topic": "Migration",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 111,
+    "word": "look for work",
+    "phonetic": "/lʊk fɔːr wɜːrk/",
+    "meaning": "tìm việc làm",
+    "example": "Immigrants look for work immediately after arriving.",
+    "topic": "Economy",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 112,
+    "word": "lack of jobs",
+    "phonetic": "/læk əv dʒɑːbz/",
+    "meaning": "thiếu việc làm",
+    "example": "Lack of jobs forces many to emigrate.",
+    "topic": "Economy",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 113,
+    "word": "a weak economy",
+    "phonetic": "/ə wiːk ɪˈkɑːnəmi/",
+    "meaning": "nền kinh tế yếu",
+    "example": "A weak economy leads to higher unemployment.",
+    "topic": "Economy",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 114,
+    "word": "economic stability",
+    "phonetic": "/ˌiːkəˈnɑːmɪk stəˈbɪləti/",
+    "meaning": "sự ổn định kinh tế",
+    "example": "Economic stability attracts foreign investors.",
+    "topic": "Economy",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 115,
+    "word": "better living conditions",
+    "phonetic": "/ˈbetər ˈlɪvɪŋ kənˈdɪʃənz/",
+    "meaning": "điều kiện sống tốt hơn",
+    "example": "Immigrants seek better living conditions abroad.",
+    "topic": "Quality of Life",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 116,
+    "word": "better job opportunities",
+    "phonetic": "/ˈbetər dʒɑːb ˌɑːpərˈtuːnətiz/",
+    "meaning": "cơ hội việc làm tốt hơn",
+    "example": "Better job opportunities pull workers to cities.",
+    "topic": "Economy",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 117,
+    "word": "attract immigrants",
+    "phonetic": "/əˈtrækt ˈɪmɪɡrənts/",
+    "meaning": "thu hút người nhập cư",
+    "example": "Rich countries attract immigrants from poorer nations.",
+    "topic": "Migration",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 118,
+    "word": "push people away",
+    "phonetic": "/pʊʃ ˈpiːpl əˈweɪ/",
+    "meaning": "đẩy con người rời đi",
+    "example": "War and poverty push people away from their homes.",
+    "topic": "Migration",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 119,
+    "word": "pull people toward",
+    "phonetic": "/pʊl ˈpiːpl təˈwɔːrd/",
+    "meaning": "kéo con người đến",
+    "example": "High wages pull people toward big cities.",
+    "topic": "Migration",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 120,
+    "word": "push factors",
+    "phonetic": "/pʊʃ ˈfæktərz/",
+    "meaning": "các yếu tố đẩy",
+    "example": "Push factors include war, famine, and poverty.",
+    "topic": "Migration",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 121,
+    "word": "pull factors",
+    "phonetic": "/pʊl ˈfæktərz/",
+    "meaning": "các yếu tố kéo",
+    "example": "Pull factors include jobs, safety, and freedom.",
+    "topic": "Migration",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 122,
+    "word": "economic factors",
+    "phonetic": "/ˌiːkəˈnɑːmɪk ˈfæktərz/",
+    "meaning": "các yếu tố kinh tế",
+    "example": "Economic factors are the main reason for migration.",
+    "topic": "Economy",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 123,
+    "word": "societal factors",
+    "phonetic": "/səˈsaɪətl ˈfæktərz/",
+    "meaning": "các yếu tố xã hội",
+    "example": "Societal factors like discrimination cause migration.",
+    "topic": "Society",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 124,
+    "word": "environmental factors",
+    "phonetic": "/ɪnˌvaɪrənˈmentl ˈfæktərz/",
+    "meaning": "các yếu tố môi trường",
+    "example": "Environmental factors like floods displace people.",
+    "topic": "Environment",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 125,
+    "word": "high crime rates",
+    "phonetic": "/haɪ kraɪm reɪts/",
+    "meaning": "tỉ lệ tội phạm cao",
+    "example": "High crime rates push residents to move away.",
+    "topic": "Safety",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 126,
+    "word": "poor medical care",
+    "phonetic": "/pʊr ˈmedɪkl ker/",
+    "meaning": "dịch vụ y tế kém",
+    "example": "Poor medical care reduces quality of life.",
+    "topic": "Healthcare",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 127,
+    "word": "access to quality education",
+    "phonetic": "/ˈækses tə ˈkwɑːləti ˌedʒuˈkeɪʃn/",
+    "meaning": "tiếp cận giáo dục chất lượng",
+    "example": "Access to quality education is a top priority.",
+    "topic": "Education",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 128,
+    "word": "expensive housing",
+    "phonetic": "/ɪkˈspensɪv ˈhaʊzɪŋ/",
+    "meaning": "nhà ở đắt đỏ",
+    "example": "Expensive housing makes cities unaffordable.",
+    "topic": "Housing",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 129,
+    "word": "high-quality housing",
+    "phonetic": "/haɪ ˈkwɑːləti ˈhaʊzɪŋ/",
+    "meaning": "nhà ở chất lượng cao",
+    "example": "High-quality housing improves well-being.",
+    "topic": "Housing",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 130,
+    "word": "few natural disasters",
+    "phonetic": "/fjuː ˈnætʃrəl dɪˈzæstərz/",
+    "meaning": "ít thiên tai",
+    "example": "Few natural disasters make a region safer.",
+    "topic": "Environment",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 131,
+    "word": "environmental pollution",
+    "phonetic": "/ɪnˌvaɪrənˈmentl pəˈluːʃn/",
+    "meaning": "ô nhiễm môi trường",
+    "example": "Environmental pollution harms health and nature.",
+    "topic": "Environment",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 132,
+    "word": "climate change",
+    "phonetic": "/ˈklaɪmət tʃeɪndʒ/",
+    "meaning": "biến đổi khí hậu",
+    "example": "Climate change causes droughts and floods.",
+    "topic": "Environment",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 133,
+    "word": "severe drought",
+    "phonetic": "/sɪˈvɪr draʊt/",
+    "meaning": "hạn hán nghiêm trọng",
+    "example": "Severe drought destroys crops and forces migration.",
+    "topic": "Environment",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 134,
+    "word": "major floods",
+    "phonetic": "/ˈmeɪdʒər flʌdz/",
+    "meaning": "lũ lụt lớn",
+    "example": "Major floods displaced thousands of families.",
+    "topic": "Environment",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 135,
+    "word": "strong earthquakes",
+    "phonetic": "/strɔːŋ ˈɜːrθkweɪks/",
+    "meaning": "động đất mạnh",
+    "example": "Strong earthquakes can destroy entire cities.",
+    "topic": "Environment",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 136,
+    "word": "crop production",
+    "phonetic": "/krɑːp prəˈdʌkʃn/",
+    "meaning": "sản xuất nông nghiệp",
+    "example": "Crop production falls during drought.",
+    "topic": "Agriculture",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 137,
+    "word": "become accustomed to a new home",
+    "phonetic": "/bɪˈkʌm əˈkʌstəmd tə ə nuː hoʊm/",
+    "meaning": "làm quen với cuộc sống mới",
+    "example": "It takes time to become accustomed to a new home.",
+    "topic": "Adaptation",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 138,
+    "word": "overcome a language barrier",
+    "phonetic": "/ˌoʊvərˈkʌm ə ˈlæŋɡwɪdʒ ˈbæriər/",
+    "meaning": "vượt qua rào cản ngôn ngữ",
+    "example": "Immigrants try to overcome a language barrier.",
+    "topic": "Adaptation",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 139,
+    "word": "face discrimination",
+    "phonetic": "/feɪs dɪˌskrɪmɪˈneɪʃn/",
+    "meaning": "đối mặt với sự phân biệt đối xử",
+    "example": "Many migrants face discrimination at work.",
+    "topic": "Society",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 140,
+    "word": "live comfortably",
+    "phonetic": "/lɪv ˈkʌmftəbli/",
+    "meaning": "sống thoải mái",
+    "example": "They work hard to live comfortably abroad.",
+    "topic": "Quality of Life",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 141,
+    "word": "a difficult decision",
+    "phonetic": "/ə ˈdɪfɪkəlt dɪˈsɪʒn/",
+    "meaning": "một quyết định khó khăn",
+    "example": "Moving abroad is a difficult decision.",
+    "topic": "Emotion",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 142,
+    "word": "familiar life",
+    "phonetic": "/fəˈmɪliər laɪf/",
+    "meaning": "cuộc sống quen thuộc",
+    "example": "Leaving a familiar life is sad.",
+    "topic": "Emotion",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 143,
+    "word": "an unfamiliar place",
+    "phonetic": "/ən ˌʌnfəˈmɪliər pleɪs/",
+    "meaning": "một nơi xa lạ",
+    "example": "An unfamiliar place can feel scary.",
+    "topic": "Emotion",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 144,
+    "word": "live in a city",
+    "phonetic": "/lɪv ɪn ə ˈsɪti/",
+    "meaning": "sống ở một thành phố",
+    "example": "She prefers to live in a city.",
+    "topic": "Urban Life",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 145,
+    "word": "access health care",
+    "phonetic": "/ˈækses helθ ker/",
+    "meaning": "tiếp cận dịch vụ y tế",
+    "example": "Everyone should access health care.",
+    "topic": "Healthcare",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 146,
+    "word": "good transportation",
+    "phonetic": "/ɡʊd ˌtrænspɔːrˈteɪʃn/",
+    "meaning": "hệ thống giao thông tốt",
+    "example": "Good transportation makes commuting easy.",
+    "topic": "Infrastructure",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 147,
+    "word": "cheap places to live",
+    "phonetic": "/tʃiːp ˈpleɪsɪz tə lɪv/",
+    "meaning": "nơi ở giá rẻ",
+    "example": "Students look for cheap places to live.",
+    "topic": "Housing",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 148,
+    "word": "good living conditions",
+    "phonetic": "/ɡʊd ˈlɪvɪŋ kənˈdɪʃənz/",
+    "meaning": "điều kiện sống tốt",
+    "example": "Good living conditions improve health.",
+    "topic": "Quality of Life",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 149,
+    "word": "livable cities",
+    "phonetic": "/ˈlɪvəbl ˈsɪtiz/",
+    "meaning": "những thành phố đáng sống",
+    "example": "Livable cities have clean air and parks.",
+    "topic": "Urban Life",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 150,
+    "word": "list of the most livable cities",
+    "phonetic": "/lɪst əv ðə moʊst ˈlɪvəbl ˈsɪtiz/",
+    "meaning": "danh sách thành phố đáng sống nhất",
+    "example": "Vienna tops the list of the most livable cities.",
+    "topic": "Urban Life",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 151,
+    "word": "take care of parents",
+    "phonetic": "/teɪk ker əv ˈperənts/",
+    "meaning": "chăm sóc bố mẹ",
+    "example": "She stays home to take care of parents.",
+    "topic": "Family",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 152,
+    "word": "work part-time",
+    "phonetic": "/wɜːrk ˈpɑːrt taɪm/",
+    "meaning": "làm việc bán thời gian",
+    "example": "Students often work part-time.",
+    "topic": "Work",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 153,
+    "word": "find work in one's field",
+    "phonetic": "/faɪnd wɜːrk ɪn wʌnz fiːld/",
+    "meaning": "tìm việc trong lĩnh vực của mình",
+    "example": "He wants to find work in one's field after graduation.",
+    "topic": "Work",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 154,
+    "word": "study architecture at university",
+    "phonetic": "/ˈstʌdi ˈɑːrkɪtektʃər/",
+    "meaning": "học kiến trúc ở đại học",
+    "example": "She will study architecture at university.",
+    "topic": "Education",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 155,
+    "word": "argue about emigrating",
+    "phonetic": "/ˈɑːrɡjuː əˈbaʊt ˈemɪɡreɪtɪŋ/",
+    "meaning": "tranh luận về việc di cư",
+    "example": "They argue about emigrating to Australia.",
+    "topic": "Family",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 156,
+    "word": "move to another country",
+    "phonetic": "/muːv tə əˈnʌðər ˈkʌntri/",
+    "meaning": "chuyển đến một quốc gia khác",
+    "example": "He plans to move to another country for work.",
+    "topic": "Migration",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 157,
+    "word": "live in a familiar culture",
+    "phonetic": "/lɪv ɪn ə fəˈmɪliər ˈkʌltʃər/",
+    "meaning": "sống trong nền văn hóa quen thuộc",
+    "example": "Some prefer to live in a familiar culture.",
+    "topic": "Culture",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 158,
+    "word": "speak the same language",
+    "phonetic": "/spiːk ðə seɪm ˈlæŋɡwɪdʒ/",
+    "meaning": "nói cùng một ngôn ngữ",
+    "example": "Immigrants feel safer if they speak the same language.",
+    "topic": "Language",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 159,
+    "word": "receive help from the community",
+    "phonetic": "/rɪˈsiːv help frʌm ðə kəˈmjuːnəti/",
+    "meaning": "nhận sự giúp đỡ từ cộng đồng",
+    "example": "Refugees receive help from the community.",
+    "topic": "Society",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 160,
+    "word": "continue to occur",
+    "phonetic": "/kənˈtɪnjuː tə əˈkɜːr/",
+    "meaning": "tiếp tục xảy ra",
+    "example": "Climate disasters continue to occur.",
+    "topic": "General",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 161,
+    "word": "give a presentation",
+    "phonetic": "/ɡɪv ə ˌpriːzenˈteɪʃn/",
+    "meaning": "đưa ra bài thuyết trình",
+    "example": "Students must give a presentation next week.",
+    "topic": "Academic",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 162,
+    "word": "discuss in a study group",
+    "phonetic": "/dɪˈskʌs ɪn ə ˈstʌdi ɡruːp/",
+    "meaning": "thảo luận trong nhóm học tập",
+    "example": "They discuss in a study group every Friday.",
+    "topic": "Academic",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 163,
+    "word": "decide on a title",
+    "phonetic": "/dɪˈsaɪd ɑːn ə ˈtaɪtl/",
+    "meaning": "quyết định tiêu đề",
+    "example": "Let's decide on a title for the project.",
+    "topic": "Academic",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 164,
+    "word": "include information",
+    "phonetic": "/ɪnˈkluːd ˌɪnfərˈmeɪʃn/",
+    "meaning": "bao gồm thông tin",
+    "example": "Please include information about sources.",
+    "topic": "Academic",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 165,
+    "word": "discuss the main points",
+    "phonetic": "/dɪˈskʌs ðə meɪn pɔɪnts/",
+    "meaning": "thảo luận các ý chính",
+    "example": "We will discuss the main points of the article.",
+    "topic": "Academic",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 166,
+    "word": "assign tasks",
+    "phonetic": "/əˈsaɪn tæsks/",
+    "meaning": "phân công nhiệm vụ",
+    "example": "The leader will assign tasks to everyone.",
+    "topic": "Work",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 167,
+    "word": "meet again later",
+    "phonetic": "/miːt əˈɡen ˈleɪtər/",
+    "meaning": "gặp lại lần sau",
+    "example": "Let's meet again later to finish.",
+    "topic": "General",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 168,
+    "word": "take notes on decisions",
+    "phonetic": "/teɪk noʊts ɑːn dɪˈsɪʒnz/",
+    "meaning": "ghi chú các quyết định",
+    "example": "Take notes on decisions for the report.",
+    "topic": "Academic",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 169,
+    "word": "summarize the discussion",
+    "phonetic": "/ˈsʌməraɪz ðə dɪˈskʌʃn/",
+    "meaning": "tóm tắt cuộc thảo luận",
+    "example": "Please summarize the discussion in two paragraphs.",
+    "topic": "Academic",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 170,
+    "word": "complete a summary",
+    "phonetic": "/kəmˈpliːt ə ˈsʌməri/",
+    "meaning": "hoàn thành bản tóm tắt",
+    "example": "You must complete a summary by Friday.",
+    "topic": "Academic",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 171,
+    "word": "emigrate from Earth",
+    "phonetic": "/ˈemɪɡreɪt frʌm ɜːrθ/",
+    "meaning": "di cư khỏi Trái Đất",
+    "example": "Sci-fi dreams of emigrating from Earth.",
+    "topic": "Space",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 172,
+    "word": "live on another planet",
+    "phonetic": "/lɪv ɑːn əˈnʌðər ˈplænɪt/",
+    "meaning": "sống trên hành tinh khác",
+    "example": "Could humans live on another planet?",
+    "topic": "Space",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 173,
+    "word": "leave Earth",
+    "phonetic": "/liːv ɜːrθ/",
+    "meaning": "rời Trái Đất",
+    "example": "Rockets leave Earth with astronauts.",
+    "topic": "Space",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 174,
+    "word": "settle on Mars",
+    "phonetic": "/ˈsetl ɑːn mɑːrz/",
+    "meaning": "định cư trên Sao Hỏa",
+    "example": "SpaceX plans to settle on Mars.",
+    "topic": "Space",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 175,
+    "word": "colonize a planet",
+    "phonetic": "/ˈkɑːlənaɪz ə ˈplænɪt/",
+    "meaning": "thuộc địa hóa một hành tinh",
+    "example": "To colonize a planet requires resources.",
+    "topic": "Space",
+    "level": "c1",
+    "status": "new"
+  },
+  {
+    "id": 176,
+    "word": "build an artificial habitat",
+    "phonetic": "/bɪld æn ˌɑːrtɪˈfɪʃl ˈhæbɪtæt/",
+    "meaning": "xây dựng nơi ở nhân tạo",
+    "example": "NASA is designing an artificial habitat.",
+    "topic": "Space",
+    "level": "c1",
+    "status": "new"
+  },
+  {
+    "id": 177,
+    "word": "face challenges",
+    "phonetic": "/feɪs ˈtʃælɪndʒɪz/",
+    "meaning": "đối mặt với thử thách",
+    "example": "Astronauts face challenges in space.",
+    "topic": "Space",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 178,
+    "word": "adapt to a new environment",
+    "phonetic": "/əˈdæpt tə ə nuː ɪnˈvaɪrənmənt/",
+    "meaning": "thích nghi với môi trường mới",
+    "example": "Life must adapt to a new environment on Mars.",
+    "topic": "Adaptation",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 179,
+    "word": "survive in harsh conditions",
+    "phonetic": "/sərˈvaɪv ɪn hɑːrʃ kənˈdɪʃənz/",
+    "meaning": "tồn tại trong điều kiện khắc nghiệt",
+    "example": "Plants cannot survive in harsh conditions without water.",
+    "topic": "Survival",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 180,
+    "word": "create sustainable life",
+    "phonetic": "/kriˈeɪt səˈsteɪnəbl laɪf/",
+    "meaning": "tạo ra sự sống bền vững",
+    "example": "We must create sustainable life off-Earth.",
+    "topic": "Environment",
+    "level": "c1",
+    "status": "new"
+  },
+  {
+    "id": 181,
+    "word": "explore the solar system",
+    "phonetic": "/ɪkˈsplɔːr ðə ˈsoʊlər ˈsɪstəm/",
+    "meaning": "khám phá hệ Mặt Trời",
+    "example": "Robots help explore the solar system.",
+    "topic": "Space",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 182,
+    "word": "travel into space",
+    "phonetic": "/ˈtrævl ˈɪntə speɪs/",
+    "meaning": "du hành vào không gian",
+    "example": "Many dream to travel into space.",
+    "topic": "Space",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 183,
+    "word": "send humans to Mars",
+    "phonetic": "/send ˈhjuːmənz tə mɑːrz/",
+    "meaning": "gửi con người lên Sao Hỏa",
+    "example": "NASA plans to send humans to Mars by 2040.",
+    "topic": "Space",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 184,
+    "word": "launch a rocket into space",
+    "phonetic": "/lɔːntʃ ə ˈrɑːkɪt ˈɪntə speɪs/",
+    "meaning": "phóng tên lửa vào không gian",
+    "example": "They will launch a rocket into space tomorrow.",
+    "topic": "Space",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 185,
+    "word": "carry essential equipment",
+    "phonetic": "/ˈkæri ɪˈsenʃl ɪˈkwɪpmənt/",
+    "meaning": "mang theo thiết bị cần thiết",
+    "example": "The shuttle carries essential equipment.",
+    "topic": "Space",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 186,
+    "word": "prepare for a mission",
+    "phonetic": "/prɪˈper fɔːr ə ˈmɪʃn/",
+    "meaning": "chuẩn bị cho nhiệm vụ",
+    "example": "Astronauts prepare for a mission for years.",
+    "topic": "Space",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 187,
+    "word": "study the surface of Mars",
+    "phonetic": "/ˈstʌdi ðə ˈsɜːrfɪs əv mɑːrz/",
+    "meaning": "nghiên cứu bề mặt Sao Hỏa",
+    "example": "Rovers study the surface of Mars.",
+    "topic": "Space",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 188,
+    "word": "build a base on Mars",
+    "phonetic": "/bɪld ə beɪs ɑːn mɑːrz/",
+    "meaning": "xây dựng căn cứ trên Sao Hỏa",
+    "example": "Scientists want to build a base on Mars.",
+    "topic": "Space",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 189,
+    "word": "search for signs of life",
+    "phonetic": "/sɜːrtʃ fɔːr saɪnz əv laɪf/",
+    "meaning": "tìm kiếm dấu hiệu sự sống",
+    "example": "Perseverance searches for signs of life.",
+    "topic": "Space",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 190,
+    "word": "collect scientific data",
+    "phonetic": "/kəˈlekt ˌsaɪənˈtɪfɪk ˈdeɪtə/",
+    "meaning": "thu thập dữ liệu khoa học",
+    "example": "Drones collect scientific data on Mars.",
+    "topic": "Science",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 191,
+    "word": "express a strong opinion",
+    "phonetic": "/ɪkˈspres ə strɔːŋ əˈpɪnjən/",
+    "meaning": "đưa ra ý kiến mạnh mẽ",
+    "example": "He expressed a strong opinion about migration.",
+    "topic": "Speaking",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 192,
+    "word": "support a viewpoint",
+    "phonetic": "/səˈpɔːrt ə ˈvjuːpɔɪnt/",
+    "meaning": "ủng hộ một quan điểm",
+    "example": "Use facts to support a viewpoint.",
+    "topic": "Speaking",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 193,
+    "word": "explain the reasons",
+    "phonetic": "/ɪkˈspleɪn ðə ˈriːzənz/",
+    "meaning": "giải thích lý do",
+    "example": "Please explain the reasons for your choice.",
+    "topic": "Speaking",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 194,
+    "word": "give examples",
+    "phonetic": "/ɡɪv ɪɡˈzæmpəlz/",
+    "meaning": "đưa ra ví dụ",
+    "example": "Give examples to make your argument stronger.",
+    "topic": "Speaking",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 195,
+    "word": "present ideas clearly",
+    "phonetic": "/prɪˈzent aɪˈdiːəz ˈklɪrli/",
+    "meaning": "trình bày ý tưởng rõ ràng",
+    "example": "Practice to present ideas clearly.",
+    "topic": "Speaking",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 196,
+    "word": "persuade the audience",
+    "phonetic": "/pərˈsweɪd ði ˈɔːdiəns/",
+    "meaning": "thuyết phục người nghe",
+    "example": "Use emotion to persuade the audience.",
+    "topic": "Speaking",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 197,
+    "word": "organize a talk",
+    "phonetic": "/ˈɔːrɡənaɪz ə tɔːk/",
+    "meaning": "tổ chức bài nói",
+    "example": "Organize a talk with an introduction and conclusion.",
+    "topic": "Speaking",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 198,
+    "word": "practice a presentation",
+    "phonetic": "/ˈpræktɪs ə ˌpriːzenˈteɪʃn/",
+    "meaning": "luyện tập bài thuyết trình",
+    "example": "Practice a presentation to avoid nervousness.",
+    "topic": "Speaking",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 199,
+    "word": "finish within the time limit",
+    "phonetic": "/ˈfɪnɪʃ wɪˈðɪn ðə taɪm ˈlɪmɪt/",
+    "meaning": "hoàn thành trong thời gian quy định",
+    "example": "Always finish within the time limit.",
+    "topic": "Speaking",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 200,
+    "word": "receive feedback from others",
+    "phonetic": "/rɪˈsiːv ˈfiːdbæk frʌm ˈʌðərz/",
+    "meaning": "nhận phản hồi từ người khác",
+    "example": "Receive feedback from others to improve.",
+    "topic": "Speaking",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 201,
+    "word": "relocate to a new place",
+    "phonetic": "/riːˈloʊkeɪt/",
+    "meaning": "di dời đến một nơi mới",
+    "example": "The company will relocate to a new place.",
+    "topic": "Migration",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 202,
+    "word": "encounter difficulties",
+    "phonetic": "/ɪnˈkaʊntər ˈdɪfɪkəltiz/",
+    "meaning": "gặp phải những khó khăn",
+    "example": "Immigrants often encounter difficulties.",
+    "topic": "Adaptation",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 203,
+    "word": "explore a new frontier",
+    "phonetic": "/ɪkˈsplɔːr ə nuː frʌnˈtɪr/",
+    "meaning": "khám phá một vùng/biên giới mới",
+    "example": "Space is the next frontier to explore.",
+    "topic": "Space",
+    "level": "c1",
+    "status": "new"
+  },
+  {
+    "id": 204,
+    "word": "Flowers attract bees with colors and smells",
+    "phonetic": "/ˈflaʊəz əˈtrækt biːz wɪð ˈkʌlərz ænd smelz/",
+    "meaning": "Hoa thu hút ong bằng màu sắc và mùi hương",
+    "example": "Flowers attract bees with colors and smells to ensure pollination.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 205,
+    "word": "Pollen plays a key role in pollination",
+    "phonetic": "/ˈpɑːlən pleɪz ə kiː roʊl ɪn ˌpɑːləˈneɪʃn/",
+    "meaning": "Phấn hoa đóng vai trò quan trọng trong thụ phấn",
+    "example": "Pollen plays a key role in pollination for plant reproduction.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 206,
+    "word": "Bees transfer pollen between plants",
+    "phonetic": "/biːz trænsˈfɜːr ˈpɑːlən bɪˈtwiːn plænts/",
+    "meaning": "Ong chuyển phấn hoa giữa các cây",
+    "example": "Bees transfer pollen between plants while collecting nectar.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 207,
+    "word": "Many plants reproduce through pollination",
+    "phonetic": "/ˈmeni plænts ˌriːprəˈduːs θruː ˌpɑːləˈneɪʃn/",
+    "meaning": "Nhiều loài thực vật sinh sản nhờ thụ phấn",
+    "example": "Many plants reproduce through pollination with the help of insects.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 208,
+    "word": "Flowers support the process of reproduction",
+    "phonetic": "/ˈflaʊəz səˈpɔːrt ðə ˈprɑːses əv ˌriːprəˈdʌkʃn/",
+    "meaning": "Hoa tạo điều kiện cho quá trình sinh sản",
+    "example": "Flowers support the process of reproduction by producing pollen.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 209,
+    "word": "Baby kangaroos are born very small",
+    "phonetic": "/ˈbeɪbi ˌkæŋɡəˈruːz ɑːr bɔːrn ˈveri smɔːl/",
+    "meaning": "Chuột túi con sinh ra rất nhỏ",
+    "example": "Baby kangaroos are born very small and undeveloped.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 210,
+    "word": "Joeys live in their mother's pouch",
+    "phonetic": "/ˈdʒoʊiz lɪv ɪn ðer ˈmʌðərz paʊtʃ/",
+    "meaning": "Chuột túi con sống trong túi của mẹ",
+    "example": "Joeys live in their mother's pouch for several months.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 211,
+    "word": "Joeys begin to leave the pouch after a few months",
+    "phonetic": "/ˈdʒoʊiz bɪˈɡɪn tə liːv ðə paʊtʃ ˈæftər ə fjuː mʌnθs/",
+    "meaning": "Chuột túi con bắt đầu rời túi sau vài tháng",
+    "example": "Joeys begin to leave the pouch after a few months to explore.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 212,
+    "word": "Adult kangaroos leave their mother's pouch",
+    "phonetic": "/əˈdʌlt ˌkæŋɡəˈruːz liːv ðer ˈmʌðərz paʊtʃ/",
+    "meaning": "Chuột túi trưởng thành rời khỏi túi mẹ",
+    "example": "Adult kangaroos leave their mother's pouch and live independently.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 213,
+    "word": "Salmon swim upstream to reproduce",
+    "phonetic": "/ˈsæmən swɪm ˌʌpˈstriːm tə ˌriːprəˈduːs/",
+    "meaning": "Cá hồi bơi ngược dòng để sinh sản",
+    "example": "Salmon swim upstream to reproduce in fresh water.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 214,
+    "word": "Salmon return to their birthplace",
+    "phonetic": "/ˈsæmən rɪˈtɜːrn tə ðer ˈbɜːrθpleɪs/",
+    "meaning": "Cá hồi quay về nơi chúng sinh ra",
+    "example": "Salmon return to their birthplace after years in the ocean.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 215,
+    "word": "Many fish do not survive the journey",
+    "phonetic": "/ˈmeni fɪʃ duː nɑːt sərˈvaɪv ðə ˈdʒɜːrni/",
+    "meaning": "Nhiều con cá không sống sót trong hành trình",
+    "example": "Many fish do not survive the journey due to predators and dams.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 216,
+    "word": "Salmon lay and fertilize eggs",
+    "phonetic": "/ˈsæmən leɪ ænd ˈfɜːrtəlaɪz eɡz/",
+    "meaning": "Cá hồi đẻ và thụ tinh trứng",
+    "example": "Salmon lay and fertilize eggs in gravel nests.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 217,
+    "word": "Baby fish swim out to sea",
+    "phonetic": "/ˈbeɪbi fɪʃ swɪm aʊt tə siː/",
+    "meaning": "Cá con bơi ra biển",
+    "example": "Baby fish swim out to sea after hatching.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 218,
+    "word": "Salmon start the life cycle again",
+    "phonetic": "/ˈsæmən stɑːrt ðə laɪf ˈsaɪkl əˈɡen/",
+    "meaning": "Cá hồi bắt đầu vòng đời mới",
+    "example": "Salmon start the life cycle again when they return to spawn.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 219,
+    "word": "Penguins live in Antarctica",
+    "phonetic": "/ˈpeŋɡwɪnz lɪv ɪn ænˈtɑːrktɪkə/",
+    "meaning": "Chim cánh cụt sống ở Nam Cực",
+    "example": "Penguins live in Antarctica where it is extremely cold.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 220,
+    "word": "Penguins gather in huge colonies",
+    "phonetic": "/ˈpeŋɡwɪnz ˈɡæðər ɪn hjuːdʒ ˈkɑːləniz/",
+    "meaning": "Chim cánh cụt tập trung thành đàn lớn",
+    "example": "Penguins gather in huge colonies to stay warm.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 221,
+    "word": "Cold weather creates challenges for birds",
+    "phonetic": "/koʊld ˈweðər kriˈeɪts ˈtʃælɪndʒɪz fɔːr bɜːrdz/",
+    "meaning": "Thời tiết lạnh gây khó khăn cho chim",
+    "example": "Cold weather creates challenges for birds trying to survive.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 222,
+    "word": "Parent birds keep their eggs warm",
+    "phonetic": "/ˈperənt bɜːrdz kiːp ðer eɡz wɔːrm/",
+    "meaning": "Chim bố mẹ giữ ấm cho trứng",
+    "example": "Parent birds keep their eggs warm to help them hatch.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 223,
+    "word": "Parents take turns caring for the eggs",
+    "phonetic": "/ˈperənts teɪk tɜːrnz ˈkerɪŋ fɔːr ði eɡz/",
+    "meaning": "Chim bố mẹ thay phiên chăm sóc trứng",
+    "example": "Parents take turns caring for the eggs while the other hunts.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 224,
+    "word": "Climate change threatens animals",
+    "phonetic": "/ˈklaɪmət tʃeɪndʒ ˈθretnz ˈænɪməlz/",
+    "meaning": "Biến đổi khí hậu đe dọa động vật",
+    "example": "Climate change threatens animals by destroying their habitats.",
+    "topic": "Environment",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 225,
+    "word": "Warmer oceans reduce food supplies",
+    "phonetic": "/ˈwɔːrmər ˈoʊʃənz rɪˈduːs fuːd səˈplaɪz/",
+    "meaning": "Đại dương ấm lên làm giảm nguồn thức ăn",
+    "example": "Warmer oceans reduce food supplies for many marine animals.",
+    "topic": "Environment",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 226,
+    "word": "Parents hunt for food to feed their chicks",
+    "phonetic": "/ˈperənts hʌnt fɔːr fuːd tə fiːd ðer tʃɪks/",
+    "meaning": "Chim bố mẹ săn mồi để nuôi con",
+    "example": "Parents hunt for food to feed their chicks every day.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 227,
+    "word": "Chicks stay alone for longer periods",
+    "phonetic": "/tʃɪks steɪ əˈloʊn fɔːr ˈlɔːŋɡər ˈpɪriədz/",
+    "meaning": "Chim con ở lại một mình lâu hơn",
+    "example": "Chicks stay alone for longer periods when parents search for food.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 228,
+    "word": "Penguins protect their young from predators",
+    "phonetic": "/ˈpeŋɡwɪnz prəˈtekt ðer jʌŋ frʌm ˈpredətərz/",
+    "meaning": "Chim cánh cụt bảo vệ con khỏi kẻ săn mồi",
+    "example": "Penguins protect their young from predators like seals.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 229,
+    "word": "Seals hunt penguins",
+    "phonetic": "/siːlz hʌnt ˈpeŋɡwɪnz/",
+    "meaning": "Hải cẩu săn chim cánh cụt",
+    "example": "Seals hunt penguins in the cold Antarctic waters.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 230,
+    "word": "Animals live in groups to survive",
+    "phonetic": "/ˈænɪməlz lɪv ɪn ɡruːps tə sərˈvaɪv/",
+    "meaning": "Động vật sống theo nhóm để tồn tại",
+    "example": "Animals live in groups to survive harsh conditions.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 231,
+    "word": "Many species struggle to stay alive",
+    "phonetic": "/ˈmeni ˈspiːʃiːz ˈstrʌɡəl tə steɪ əˈlaɪv/",
+    "meaning": "Nhiều loài phải đấu tranh để sống sót",
+    "example": "Many species struggle to stay alive due to climate change.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 232,
+    "word": "Animals defend their territory",
+    "phonetic": "/ˈænɪməlz dɪˈfend ðer ˈterɪtɔːri/",
+    "meaning": "Động vật bảo vệ lãnh thổ của mình",
+    "example": "Animals defend their territory from other groups.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 233,
+    "word": "Some colonies lack enough space",
+    "phonetic": "/sʌm ˈkɑːləniz læk ɪˈnʌf speɪs/",
+    "meaning": "Một số đàn chim thiếu không gian",
+    "example": "Some colonies lack enough space for all members.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 234,
+    "word": "Birds find small territories",
+    "phonetic": "/bɜːrdz faɪnd smɔːl ˈterɪtɔːriz/",
+    "meaning": "Chim tìm kiếm lãnh thổ nhỏ",
+    "example": "Birds find small territories to build their nests.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 235,
+    "word": "Salmon face many challenges",
+    "phonetic": "/ˈsæmən feɪs ˈmeni ˈtʃælɪndʒɪz/",
+    "meaning": "Cá hồi đối mặt với nhiều thử thách",
+    "example": "Salmon face many challenges including waterfalls and predators.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 236,
+    "word": "Plants depend on insects",
+    "phonetic": "/plænts dɪˈpend ɑːn ˈɪnsekts/",
+    "meaning": "Thực vật phụ thuộc vào côn trùng",
+    "example": "Plants depend on insects for pollination.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 237,
+    "word": "Bees help plants reproduce",
+    "phonetic": "/biːz help plænts ˌriːprəˈduːs/",
+    "meaning": "Ong giúp cây sinh sản",
+    "example": "Bees help plants reproduce by carrying pollen.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 238,
+    "word": "Parents share responsibilities",
+    "phonetic": "/ˈperənts ʃer rɪˌspɑːnsəˈbɪlətiz/",
+    "meaning": "Chim bố mẹ chia sẻ trách nhiệm",
+    "example": "Parents share responsibilities to raise their young.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 239,
+    "word": "Chicks hatch from eggs",
+    "phonetic": "/tʃɪks hætʃ frʌm eɡz/",
+    "meaning": "Chim non nở ra từ trứng",
+    "example": "Chicks hatch from eggs after several weeks.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 240,
+    "word": "Chicks need protection",
+    "phonetic": "/tʃɪks niːd prəˈtekʃn/",
+    "meaning": "Chim con cần được bảo vệ",
+    "example": "Chicks need protection from cold and predators.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 241,
+    "word": "Animals migrate to reproduce",
+    "phonetic": "/ˈænɪməlz ˈmaɪɡreɪt tə ˌriːprəˈduːs/",
+    "meaning": "Động vật di cư để sinh sản",
+    "example": "Many animals migrate to reproduce in safer areas.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 242,
+    "word": "Salmon swim hundreds of kilometers",
+    "phonetic": "/ˈsæmən swɪm ˈhʌndrədz əv kɪˈlɑːmətərz/",
+    "meaning": "Cá hồi bơi hàng trăm cây số",
+    "example": "Salmon swim hundreds of kilometers to reach spawning grounds.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 243,
+    "word": "Many animals raise their young",
+    "phonetic": "/ˈmeni ˈænɪməlz reɪz ðer jʌŋ/",
+    "meaning": "Nhiều loài động vật nuôi con",
+    "example": "Many animals raise their young until they are independent.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 244,
+    "word": "Bees search for nectar",
+    "phonetic": "/biːz sɜːrtʃ fɔːr ˈnektər/",
+    "meaning": "Ong tìm mật hoa",
+    "example": "Bees search for nectar to make honey.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 245,
+    "word": "Flowers produce pollen",
+    "phonetic": "/ˈflaʊəz prəˈduːs ˈpɑːlən/",
+    "meaning": "Hoa sản xuất phấn hoa",
+    "example": "Flowers produce pollen as part of reproduction.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 246,
+    "word": "Plants grow through pollination",
+    "phonetic": "/plænts ɡroʊ θruː ˌpɑːləˈneɪʃn/",
+    "meaning": "Cây phát triển nhờ thụ phấn",
+    "example": "Plants grow through pollination by insects or wind.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 247,
+    "word": "Animals adapt to cold environments",
+    "phonetic": "/ˈænɪməlz əˈdæpt tə koʊld ɪnˈvaɪrənmənts/",
+    "meaning": "Động vật thích nghi với môi trường lạnh",
+    "example": "Penguins adapt to cold environments with thick feathers.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 248,
+    "word": "Birds hold eggs between their legs",
+    "phonetic": "/bɜːrdz hoʊld eɡz bɪˈtwiːn ðer leɡz/",
+    "meaning": "Chim giữ trứng giữa hai chân",
+    "example": "Penguins hold eggs between their legs to keep them warm.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 249,
+    "word": "Young fish grow in the ocean",
+    "phonetic": "/jʌŋ fɪʃ ɡroʊ ɪn ði ˈoʊʃən/",
+    "meaning": "Cá con phát triển ngoài biển",
+    "example": "Young fish grow in the ocean before returning to rivers.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 250,
+    "word": "Salmon live in the sea for years",
+    "phonetic": "/ˈsæmən lɪv ɪn ðə siː fɔːr jɪrz/",
+    "meaning": "Cá hồi sống vài năm ngoài biển",
+    "example": "Salmon live in the sea for years before returning to spawn.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 251,
+    "word": "Birds build nests to lay eggs",
+    "phonetic": "/bɜːrdz bɪld nests tə leɪ eɡz/",
+    "meaning": "Chim xây tổ để đẻ trứng",
+    "example": "Birds build nests to lay eggs and raise chicks.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 252,
+    "word": "Animals search for food daily",
+    "phonetic": "/ˈænɪməlz sɜːrtʃ fɔːr fuːd ˈdeɪli/",
+    "meaning": "Động vật tìm thức ăn mỗi ngày",
+    "example": "Animals search for food daily to survive.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 253,
+    "word": "Birds guard their small territories",
+    "phonetic": "/bɜːrdz ɡɑːrd ðer smɔːl ˈterɪtɔːriz/",
+    "meaning": "Chim bảo vệ lãnh thổ nhỏ của mình",
+    "example": "Birds guard their small territories from other birds.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 254,
+    "word": "Mother kangaroos care for their joeys",
+    "phonetic": "/ˈmʌðər ˌkæŋɡəˈruːz ker fɔːr ðer ˈdʒoʊiz/",
+    "meaning": "Chuột túi mẹ chăm sóc con",
+    "example": "Mother kangaroos care for their joeys inside their pouch.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 255,
+    "word": "Joeys drink their mother's milk",
+    "phonetic": "/ˈdʒoʊiz drɪŋk ðer ˈmʌðərz mɪlk/",
+    "meaning": "Chuột túi con bú sữa mẹ",
+    "example": "Joeys drink their mother's milk until they grow bigger.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 256,
+    "word": "Salmon die after reproducing",
+    "phonetic": "/ˈsæmən daɪ ˈæftər ˌriːprəˈduːsɪŋ/",
+    "meaning": "Cá hồi chết sau khi sinh sản",
+    "example": "Most salmon die after reproducing once.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 257,
+    "word": "Penguins endure harsh weather",
+    "phonetic": "/ˈpeŋɡwɪnz ɪnˈdʊr hɑːrʃ ˈweðər/",
+    "meaning": "Chim cánh cụt chịu đựng thời tiết khắc nghiệt",
+    "example": "Penguins endure harsh weather in Antarctica.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 258,
+    "word": "The ocean provides food for birds",
+    "phonetic": "/ði ˈoʊʃən prəˈvaɪdz fuːd fɔːr bɜːrdz/",
+    "meaning": "Đại dương cung cấp thức ăn cho chim",
+    "example": "The ocean provides food for birds like penguins and seagulls.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 259,
+    "word": "Animals face predators",
+    "phonetic": "/ˈænɪməlz feɪs ˈpredətərz/",
+    "meaning": "Động vật phải đối mặt với kẻ săn mồi",
+    "example": "Small animals face predators every day.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 260,
+    "word": "Birds form large groups",
+    "phonetic": "/bɜːrdz fɔːrm lɑːrdʒ ɡruːps/",
+    "meaning": "Chim tập hợp thành nhóm lớn",
+    "example": "Birds form large groups for protection and warmth.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 261,
+    "word": "Bees fly from flower to flower",
+    "phonetic": "/biːz flaɪ frʌm ˈflaʊər tə ˈflaʊər/",
+    "meaning": "Ong bay từ hoa này sang hoa khác",
+    "example": "Bees fly from flower to flower collecting nectar.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 262,
+    "word": "Plants need pollen to reproduce",
+    "phonetic": "/plænts niːd ˈpɑːlən tə ˌriːprəˈduːs/",
+    "meaning": "Thực vật cần phấn hoa để sinh sản",
+    "example": "Plants need pollen to reproduce and produce seeds.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 263,
+    "word": "Parents raise their chicks until adulthood",
+    "phonetic": "/ˈperənts reɪz ðer tʃɪks ənˈtɪl əˈdʌlthʊd/",
+    "meaning": "Chim bố mẹ nuôi con đến khi trưởng thành",
+    "example": "Parents raise their chicks until adulthood.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 264,
+    "word": "Cold temperatures affect eggs",
+    "phonetic": "/koʊld ˈtemprətʃərz əˈfekt eɡz/",
+    "meaning": "Nhiệt độ lạnh ảnh hưởng đến trứng",
+    "example": "Cold temperatures affect eggs and can stop them from hatching.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 265,
+    "word": "Chicks learn to survive",
+    "phonetic": "/tʃɪks lɜːrn tə sərˈvaɪv/",
+    "meaning": "Chim con học cách sinh tồn",
+    "example": "Chicks learn to survive by watching their parents.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 266,
+    "word": "Salmon overcome strong currents",
+    "phonetic": "/ˈsæmən ˌoʊvərˈkʌm strɔːŋ ˈkɜːrənts/",
+    "meaning": "Cá hồi vượt qua dòng nước mạnh",
+    "example": "Salmon overcome strong currents to swim upstream.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 267,
+    "word": "Animals protect their offspring",
+    "phonetic": "/ˈænɪməlz prəˈtekt ðer ˈɔːfsprɪŋ/",
+    "meaning": "Động vật bảo vệ con non",
+    "example": "Animals protect their offspring from danger.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 268,
+    "word": "Birds hunt under the sea",
+    "phonetic": "/bɜːrdz hʌnt ˈʌndər ðə siː/",
+    "meaning": "Chim săn mồi dưới biển",
+    "example": "Penguins hunt under the sea for fish and krill.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 269,
+    "word": "Some fish fail to complete the journey",
+    "phonetic": "/sʌm fɪʃ feɪl tə kəmˈpliːt ðə ˈdʒɜːrni/",
+    "meaning": "Một số cá không hoàn thành hành trình",
+    "example": "Some fish fail to complete the journey due to obstacles.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 270,
+    "word": "Animals find safe places to reproduce",
+    "phonetic": "/ˈænɪməlz faɪnd seɪf ˈpleɪsɪz tə ˌriːprəˈduːs/",
+    "meaning": "Động vật phải tìm nơi sinh sản an toàn",
+    "example": "Animals find safe places to reproduce away from predators.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 271,
+    "word": "Penguins take turns incubating eggs",
+    "phonetic": "/ˈpeŋɡwɪnz teɪk tɜːrnz ˈɪŋkjubeɪtɪŋ eɡz/",
+    "meaning": "Chim cánh cụt thay phiên ấp trứng",
+    "example": "Penguins take turns incubating eggs to keep them warm.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 272,
+    "word": "Climate change changes habitats",
+    "phonetic": "/ˈklaɪmət tʃeɪndʒ ˈtʃeɪndʒɪz ˈhæbɪtæts/",
+    "meaning": "Biến đổi khí hậu làm thay đổi môi trường sống",
+    "example": "Climate change changes habitats and forces animals to move.",
+    "topic": "Environment",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 273,
+    "word": "Many species are threatened by the environment",
+    "phonetic": "/ˈmeni ˈspiːʃiːz ɑːr ˈθretnd baɪ ði ɪnˈvaɪrənmənt/",
+    "meaning": "Nhiều loài bị đe dọa bởi môi trường",
+    "example": "Many species are threatened by the environment and human activity.",
+    "topic": "Environment",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 274,
+    "word": "Animals reproduce to continue their species",
+    "phonetic": "/ˈænɪməlz ˌriːprəˈduːs tə kənˈtɪnjuː ðer ˈspiːʃiːz/",
+    "meaning": "Động vật sinh sản để duy trì nòi giống",
+    "example": "Animals reproduce to continue their species for future generations.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 275,
+    "word": "Birds search far from their nests",
+    "phonetic": "/bɜːrdz sɜːrtʃ fɑːr frʌm ðer nests/",
+    "meaning": "Chim tìm kiếm thức ăn xa tổ",
+    "example": "Birds search far from their nests to find enough food.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 276,
+    "word": "Salmon rely on instinct",
+    "phonetic": "/ˈsæmən rɪˈlaɪ ɑːn ˈɪnstɪŋkt/",
+    "meaning": "Cá hồi dựa vào bản năng",
+    "example": "Salmon rely on instinct to find their way home.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 277,
+    "word": "Plants depend on nature",
+    "phonetic": "/plænts dɪˈpend ɑːn ˈneɪtʃər/",
+    "meaning": "Thực vật phụ thuộc vào thiên nhiên",
+    "example": "Plants depend on nature for water, sunlight, and pollination.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 278,
+    "word": "Animals adapt to survive",
+    "phonetic": "/ˈænɪməlz əˈdæpt tə sərˈvaɪv/",
+    "meaning": "Động vật thích nghi để tồn tại",
+    "example": "Animals adapt to survive in changing environments.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 279,
+    "word": "Penguins live in colonies",
+    "phonetic": "/ˈpeŋɡwɪnz lɪv ɪn ˈkɑːləniz/",
+    "meaning": "Chim cánh cụt sống thành từng đàn",
+    "example": "Penguins live in colonies to protect each other.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 280,
+    "word": "Joeys grow quickly",
+    "phonetic": "/ˈdʒoʊiz ɡroʊ ˈkwɪkli/",
+    "meaning": "Chuột túi con phát triển nhanh",
+    "example": "Joeys grow quickly inside their mother's pouch.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 281,
+    "word": "Salmon begin a long journey",
+    "phonetic": "/ˈsæmən bɪˈɡɪn ə lɔːŋ ˈdʒɜːrni/",
+    "meaning": "Cá hồi bắt đầu cuộc hành trình dài",
+    "example": "Salmon begin a long journey upstream to reproduce.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 282,
+    "word": "Chicks stay close to their parents",
+    "phonetic": "/tʃɪks steɪ kloʊs tə ðer ˈperənts/",
+    "meaning": "Chim con ở gần bố mẹ",
+    "example": "Chicks stay close to their parents for warmth and safety.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 283,
+    "word": "Animals share living space",
+    "phonetic": "/ˈænɪməlz ʃer ˈlɪvɪŋ speɪs/",
+    "meaning": "Động vật phải chia sẻ không gian sống",
+    "example": "Animals share living space with other species.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 284,
+    "word": "Flowers bloom in spring",
+    "phonetic": "/ˈflaʊəz bluːm ɪn sprɪŋ/",
+    "meaning": "Hoa nở vào mùa xuân",
+    "example": "Flowers bloom in spring when the weather warms up.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 285,
+    "word": "Bees collect nectar",
+    "phonetic": "/biːz kəˈlekt ˈnektər/",
+    "meaning": "Ong thu thập mật hoa",
+    "example": "Bees collect nectar to bring back to the hive.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 286,
+    "word": "Birds carefully protect their eggs",
+    "phonetic": "/bɜːrdz ˈkerfəli prəˈtekt ðer eɡz/",
+    "meaning": "Chim giữ trứng cẩn thận",
+    "example": "Birds carefully protect their eggs from predators.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 287,
+    "word": "Salmon fight to survive",
+    "phonetic": "/ˈsæmən faɪt tə sərˈvaɪv/",
+    "meaning": "Cá hồi chiến đấu để sinh tồn",
+    "example": "Salmon fight to survive against strong currents and predators.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 288,
+    "word": "Animals endure cold climates",
+    "phonetic": "/ˈænɪməlz ɪnˈdʊr koʊld ˈklaɪməts/",
+    "meaning": "Động vật phải chịu đựng khí hậu lạnh",
+    "example": "Many animals endure cold climates by growing thick fur.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 289,
+    "word": "Penguins care for their chicks",
+    "phonetic": "/ˈpeŋɡwɪnz ker fɔːr ðer tʃɪks/",
+    "meaning": "Chim cánh cụt chăm sóc con non",
+    "example": "Penguins care for their chicks until they can swim.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 290,
+    "word": "Salmon find their way home",
+    "phonetic": "/ˈsæmən faɪnd ðer weɪ hoʊm/",
+    "meaning": "Cá hồi tìm đường về nhà",
+    "example": "Salmon find their way home using the Earth's magnetic field.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 291,
+    "word": "Animals nurture the next generation",
+    "phonetic": "/ˈænɪməlz ˈnɜːrtʃər ðə nekst ˌdʒenəˈreɪʃn/",
+    "meaning": "Động vật nuôi dưỡng thế hệ tiếp theo",
+    "example": "Animals nurture the next generation by providing food and protection.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 292,
+    "word": "Chicks grow with proper food",
+    "phonetic": "/tʃɪks ɡroʊ wɪð ˈprɑːpər fuːd/",
+    "meaning": "Chim con phát triển nhờ thức ăn",
+    "example": "Chicks grow with proper food from their parents.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 293,
+    "word": "The ocean changes with the climate",
+    "phonetic": "/ði ˈoʊʃən ˈtʃeɪndʒɪz wɪð ðə ˈklaɪmət/",
+    "meaning": "Đại dương thay đổi theo khí hậu",
+    "example": "The ocean changes with the climate, affecting marine life.",
+    "topic": "Environment",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 294,
+    "word": "Animals need food to live",
+    "phonetic": "/ˈænɪməlz niːd fuːd tə lɪv/",
+    "meaning": "Động vật cần thức ăn để sống",
+    "example": "All animals need food to live and grow.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 295,
+    "word": "Birds build large communities",
+    "phonetic": "/bɜːrdz bɪld lɑːrdʒ kəˈmjuːnətiz/",
+    "meaning": "Chim xây dựng cộng đồng lớn",
+    "example": "Penguins build large communities called colonies.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 296,
+    "word": "Salmon continue their life cycle",
+    "phonetic": "/ˈsæmən kənˈtɪnjuː ðer laɪf ˈsaɪkl/",
+    "meaning": "Cá hồi tiếp tục vòng đời",
+    "example": "Salmon continue their life cycle by returning to spawn.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 297,
+    "word": "Plants produce seeds",
+    "phonetic": "/plænts prəˈduːs siːdz/",
+    "meaning": "Thực vật tạo ra hạt giống",
+    "example": "Plants produce seeds to grow new plants.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 298,
+    "word": "Bees play an important role",
+    "phonetic": "/biːz pleɪ ən ɪmˈpɔːrtnt roʊl/",
+    "meaning": "Ong đóng vai trò quan trọng",
+    "example": "Bees play an important role in pollination.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 299,
+    "word": "Birds protect eggs from the cold",
+    "phonetic": "/bɜːrdz prəˈtekt eɡz frʌm ðə koʊld/",
+    "meaning": "Chim bảo vệ trứng khỏi giá lạnh",
+    "example": "Birds protect eggs from the cold by keeping them warm.",
+    "topic": "Nature",
+    "level": "b1",
+    "status": "new"
+  },
+  {
+    "id": 300,
+    "word": "Salmon overcome dangers",
+    "phonetic": "/ˈsæmən ˌoʊvərˈkʌm ˈdeɪndʒərz/",
+    "meaning": "Cá hồi vượt qua nguy hiểm",
+    "example": "Salmon overcome dangers like waterfalls and predators.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 301,
+    "word": "Animals hunt to survive",
+    "phonetic": "/ˈænɪməlz hʌnt tə sərˈvaɪv/",
+    "meaning": "Động vật săn mồi để tồn tại",
+    "example": "Many animals hunt to survive in the wild.",
+    "topic": "Nature",
+    "level": "a2",
+    "status": "new"
+  },
+  {
+    "id": 302,
+    "word": "Penguins adapt to their environment",
+    "phonetic": "/ˈpeŋɡwɪnz əˈdæpt tə ðer ɪnˈvaɪrənmənt/",
+    "meaning": "Chim cánh cụt thích nghi với môi trường",
+    "example": "Penguins adapt to their environment with special feathers and body fat.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  },
+  {
+    "id": 303,
+    "word": "Many animals face challenges",
+    "phonetic": "/ˈmeni ˈænɪməlz feɪs ˈtʃælɪndʒɪz/",
+    "meaning": "Nhiều loài động vật đối mặt với thử thách",
+    "example": "Many animals face challenges from climate change and habitat loss.",
+    "topic": "Nature",
+    "level": "b2",
+    "status": "new"
+  }
+]
